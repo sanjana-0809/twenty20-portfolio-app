@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<title>Portfolio</title>
+</head>
+<body>
+
+<h1>My Portfolio</h1>
+<h3>Email: <span id="email"></span></h3>
+
+<h2>About Me</h2>
+<p>Engineering student passionate about web development.</p>
+
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>MongoDB</li>
+</ul>
+
+<h2>Projects</h2>
+<p>Authentication Portfolio App</p>
+
+<button onclick="logout()">Logout</button>
+
+<script>
+document.getElementById("email").innerText =
+localStorage.getItem("email");
+
+function logout(){
+ localStorage.clear();
+ window.location="index.html";
+}
+</script>
+
+</body>
+</html>
